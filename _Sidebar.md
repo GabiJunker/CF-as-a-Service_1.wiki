@@ -1,3 +1,1 @@
-Links
-Board
-Issues
+Sidebar test
